@@ -17,7 +17,7 @@ namespace HarmonyLua
     class PluginInfo
     {
         public const string GUID = "rost.moment.unity.harmonylua";
-        public const string VERSION = "0.0.3";
+        public const string VERSION = "0.0.4";
         public const string NAME = "HarmonyLua";
     }
 
